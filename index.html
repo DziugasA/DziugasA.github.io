@@ -591,19 +591,61 @@
               <div class="row gy-4">
 
                 <div class="col-md-6">
-                  <input type="text" name="name" class="form-control" placeholder="Jūsų vardas" required="">
+                  <label class="form-label" for="contact-first-name">Vardas</label>
+                  <input type="text" id="contact-first-name" name="name" class="form-control" autocomplete="given-name" data-validate="name" aria-describedby="contact-first-name-error" required>
+                  <span class="field-error" id="contact-first-name-error" aria-live="polite"></span>
                 </div>
 
-                <div class="col-md-6 ">
-                  <input type="email" class="form-control" name="email" placeholder="Jūsų el. paštas" required="">
+                <div class="col-md-6">
+                  <label class="form-label" for="contact-last-name">Pavardė</label>
+                  <input type="text" id="contact-last-name" name="surname" class="form-control" autocomplete="family-name" data-validate="name" aria-describedby="contact-last-name-error" required>
+                  <span class="field-error" id="contact-last-name-error" aria-live="polite"></span>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label" for="contact-email">El. paštas</label>
+                  <input type="email" id="contact-email" class="form-control" name="email" autocomplete="email" data-validate="email" aria-describedby="contact-email-error" required>
+                  <span class="field-error" id="contact-email-error" aria-live="polite"></span>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label" for="contact-phone">Telefono numeris</label>
+                  <input type="tel" id="contact-phone" class="form-control" name="phone" autocomplete="tel" inputmode="numeric" maxlength="14" data-validate="phone" aria-describedby="contact-phone-error" required>
+                  <span class="field-error" id="contact-phone-error" aria-live="polite"></span>
                 </div>
 
                 <div class="col-md-12">
-                  <input type="text" class="form-control" name="subject" placeholder="Tema" required="">
+                  <label class="form-label" for="contact-address">Adresas</label>
+                  <input type="text" id="contact-address" class="form-control" name="address" autocomplete="street-address" data-validate="required" aria-describedby="contact-address-error" required>
+                  <span class="field-error" id="contact-address-error" aria-live="polite"></span>
                 </div>
 
+                <fieldset class="col-md-12">
+                  <legend class="form-label">Įvertinkite (nuo 1 iki 10)</legend>
+                  <div class="row gy-3">
+                    <div class="col-md-4">
+                      <label class="form-label" for="rating-clarity">Informacijos aiškumas</label>
+                      <input type="number" id="rating-clarity" class="form-control" name="rating_clarity" min="1" max="10" step="1" inputmode="numeric" data-validate="rating" aria-describedby="rating-clarity-error" required>
+                      <span class="field-error" id="rating-clarity-error" aria-live="polite"></span>
+                    </div>
+                    <div class="col-md-4">
+                      <label class="form-label" for="rating-design">Svetainės dizainas</label>
+                      <input type="number" id="rating-design" class="form-control" name="rating_design" min="1" max="10" step="1" inputmode="numeric" data-validate="rating" aria-describedby="rating-design-error" required>
+                      <span class="field-error" id="rating-design-error" aria-live="polite"></span>
+                    </div>
+                    <div class="col-md-4">
+                      <label class="form-label" for="rating-navigation">Naršymo patogumas</label>
+                      <input type="number" id="rating-navigation" class="form-control" name="rating_navigation" min="1" max="10" step="1" inputmode="numeric" data-validate="rating" aria-describedby="rating-navigation-error" required>
+                      <span class="field-error" id="rating-navigation-error" aria-live="polite"></span>
+                    </div>
+                  </div>
+                </fieldset>
+
+                <input type="hidden" name="subject" value="Kontaktų formos įvertinimas">
+
                 <div class="col-md-12">
-                  <textarea class="form-control" name="message" rows="6" placeholder="Žinutė" required=""></textarea>
+                  <label class="form-label" for="contact-message">Papildoma žinutė (nebūtina)</label>
+                  <textarea id="contact-message" class="form-control" name="message" rows="4"></textarea>
                 </div>
 
                 <div class="col-md-12 text-center">
@@ -611,10 +653,12 @@
                   <div class="error-message"></div>
                   <div class="sent-message">Jūsų žinutė buvo išsiųsta. Ačiū!</div>
 
-                  <button type="submit">Siųsti žinutę</button>
+                  <button type="button" id="contact-clear">Išvalyti</button>
+                  <button type="submit" disabled>Siųsti</button>
                 </div>
 
               </div>
+              <div id="contact-form-results" class="form-results" aria-live="polite" hidden></div>
             </form>
           </div><!-- End Contact Form -->
 
@@ -672,6 +716,7 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/custom.js"></script>
 
 </body>
 
