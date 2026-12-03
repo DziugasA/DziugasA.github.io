@@ -49,6 +49,7 @@
         <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i><span>Pagrindinis</span></a></li>
         <li><a href="#about"><i class="bi bi-person navicon"></i><span>Apie</span></a></li>
         <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i><span>Resiume</span></a></li>
+        <li><a href="#competencies"><i class="bi bi-layers navicon"></i><span>Kompetencijos</span></a></li>
         <li><a href="#portfolio"><i class="bi bi-images navicon"></i><span>Portfilis</span></a></li>
         <li><a href="#services"><i class="bi bi-hdd-stack navicon"></i><span>Paslaugos</span></a></li>
         <li><a href="#contact"><i class="bi bi-envelope navicon"></i><span>Kontaktai</span></a></li>
@@ -202,6 +203,139 @@
       </div>
 
     </section><!-- /Resume Section -->
+
+    <!-- Competency Progress Section -->
+    <section id="competencies" class="competencies section">
+      <div class="container">
+        <div class="competency-heading">
+          <i class="bi bi-layers" aria-hidden="true"></i>
+          <div>
+            <h2>Kompetencijų pažanga</h2>
+            <p>Įgūdžių mokymosi ir pasiekimų suvestinė</p>
+          </div>
+        </div>
+
+        <div class="competency-overview">
+          <div class="competency-stats">
+            <div class="competency-stat xp-stat">
+              <i class="bi bi-star" aria-hidden="true"></i>
+              <div><span>Bendras XP</span><strong>90 XP</strong></div>
+            </div>
+            <div class="competency-stat level-stat">
+              <i class="bi bi-bar-chart-line" aria-hidden="true"></i>
+              <div><span>Lygis</span><strong>2</strong></div>
+            </div>
+            <div class="competency-stat rank-stat">
+              <i class="bi bi-trophy" aria-hidden="true"></i>
+              <div><span>Rangas</span><strong>Praktikantas</strong></div>
+            </div>
+          </div>
+
+          <div class="competency-progress">
+            <div class="competency-progress-label">
+              <span>Progresas iki kito lygio</span>
+              <strong>60%</strong>
+            </div>
+            <div class="competency-progress-track" role="progressbar" aria-label="Progresas iki kito lygio" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+              <span style="width: 60%">60%</span>
+            </div>
+          </div>
+
+          <div class="competency-levels">
+            <table class="competency-level-table">
+              <caption>Lygių ir rangų ribos</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Lygis</th>
+                  <th scope="col">Patirties taškai (XP)</th>
+                  <th scope="col">Rangas</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">1</th>
+                  <td>0–49 XP</td>
+                  <td>Pradedantysis</td>
+                </tr>
+                <tr class="current-level">
+                  <th scope="row">2</th>
+                  <td>50–149 XP</td>
+                  <td>Praktikantas</td>
+                </tr>
+                <tr>
+                  <th scope="row">3</th>
+                  <td>150–299 XP</td>
+                  <td>Specialistas</td>
+                </tr>
+                <tr>
+                  <th scope="row">4</th>
+                  <td>&ge;300 XP</td>
+                  <td>Profesionalas</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="competency-summary">
+            <span><i class="bi bi-code-slash" aria-hidden="true"></i> Įgūdžiai: <strong>8</strong></span>
+            <span><i class="bi bi-check-circle" aria-hidden="true"></i> Atlikta: <strong>3</strong></span>
+            <span><i class="bi bi-pie-chart" aria-hidden="true"></i> Pažanga: <strong>38%</strong></span>
+          </div>
+        </div>
+
+        <div class="row g-3 competency-columns">
+          <div class="col-lg-4">
+            <div class="competency-column planned-column">
+              <h3><i class="bi bi-calendar-event" aria-hidden="true"></i> Planuojama</h3>
+              <article class="competency-card">
+                <i class="bi bi-code competency-card-icon" aria-hidden="true"></i>
+                <div><h4>JavaScript įvykiai</h4><span class="competency-status">Planuojama</span><span class="competency-xp">XP: 50</span></div>
+              </article>
+              <article class="competency-card">
+                <i class="bi bi-diagram-3 competency-card-icon" aria-hidden="true"></i>
+                <div><h4>DOM valdymas</h4><span class="competency-status">Planuojama</span><span class="competency-xp">XP: 50</span></div>
+              </article>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="competency-column learning-column">
+              <h3><i class="bi bi-book" aria-hidden="true"></i> Mokomasi</h3>
+              <article class="competency-card">
+                <i class="bi bi-filetype-html competency-card-icon" aria-hidden="true"></i>
+                <div><h4>HTML pagrindai</h4><span class="competency-status">Mokomasi</span><span class="competency-xp">XP: 40</span></div>
+              </article>
+              <article class="competency-card">
+                <i class="bi bi-filetype-css competency-card-icon" aria-hidden="true"></i>
+                <div><h4>CSS stilizavimas</h4><span class="competency-status">Mokomasi</span><span class="competency-xp">XP: 40</span></div>
+              </article>
+              <article class="competency-card">
+                <i class="bi bi-ui-checks competency-card-icon" aria-hidden="true"></i>
+                <div><h4>Formų validacija</h4><span class="competency-status">Mokomasi</span><span class="competency-xp">XP: 30</span></div>
+              </article>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="competency-column completed-column">
+              <h3><i class="bi bi-check-circle" aria-hidden="true"></i> Atlikta</h3>
+              <article class="competency-card">
+                <i class="bi bi-display competency-card-icon" aria-hidden="true"></i>
+                <div><h4>Responsive dizainas</h4><span class="competency-status">Atlikta</span><span class="competency-xp">XP: 40</span></div>
+              </article>
+              <article class="competency-card">
+                <i class="bi bi-github competency-card-icon" aria-hidden="true"></i>
+                <div><h4>GitHub Pages</h4><span class="competency-status">Atlikta</span><span class="competency-xp">XP: 20</span></div>
+              </article>
+              <article class="competency-card">
+                <i class="bi bi-grid competency-card-icon" aria-hidden="true"></i>
+                <div><h4>Flexbox ir Grid</h4><span class="competency-status">Atlikta</span><span class="competency-xp">XP: 30</span></div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- /Competency Progress Section -->
 
     <!-- Portfolio Section -->
     <section id="portfolio" class="portfolio section">
