@@ -1,15 +1,23 @@
-/* Custom typography */
 :root {
-	--default-font: "Trebuchet MS", Arial, sans-serif;
-	--heading-font: Georgia, "Times New Roman", serif;
-	--heading-color: #17324d;
-	--default-color: #35465a;
+  --default-font: "Lucida Console",  system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --heading-font: "Times New Roman",  sans-serif;
+  --nav-font: "Poppins",  sans-serif;
+}
+
+/* Global Colors - The following color variables are used throughout the website. Updating them here will change the color scheme of the entire website */
+:root { 
+  --background-color: #daf0f3; /* Background color for the entire website, including individual sections */
+  --default-color: #272829; /* Default color used for the majority of the text content across the entire website */
+  --heading-color: #478cdb; /* Color for headings, subheadings and title throughout the website */
+  --accent-color: #512dd6; /* Accent color that represents your brand on the website. It's used for buttons, links, and other elements that need to stand out */
+  --surface-color: #ffffff; /* The surface color is used as a background of boxed elements within sections, such as cards, icon boxes, or other elements that require a visual separation from the global background. */
+  --contrast-color: #ffffff; /* Contrast color for text, ensuring readability against backgrounds of accent, heading, or default colors. */
 }
 
 body {
-	font-family: var(--default-font);
-	font-size: 16px;
-	line-height: 1.75;
+  color: var(--default-color);
+  background-color: var(--background-color);
+  font-family: var(--default-font);
 }
 
 h1,
@@ -18,117 +26,17 @@ h3,
 h4,
 h5,
 h6 {
-	color: var(--heading-color);
-	font-family: var(--heading-font);
-	font-weight: 700;
-	line-height: 1.2;
+  color: var(--heading-color);
+  font-family: var(--heading-font);
 }
 
-h1 {
-	font-size: clamp(2.5rem, 5vw, 3.75rem);
-	letter-spacing: -0.04em;
+a {
+  color: var(--accent-color);
+  text-decoration: none;
+  transition: 0.3s;
 }
 
-h2,
-.section-title h2,
-.hero h2,
-.about .content h2 {
-	font-size: clamp(2rem, 4vw, 2.75rem);
-	letter-spacing: -0.025em;
-}
-
-h3,
-.service-item h3,
-.footer h3 {
-	font-size: 1.5rem;
-	color: #176b70;
-}
-
-h4 {
-	font-size: 1.25rem;
-}
-
-h5 {
-	font-size: 1.1rem;
-}
-
-h6 {
-	font-size: 1rem;
-	text-transform: uppercase;
-	letter-spacing: 0.08em;
-}
-
-p,
-.hero p,
-.service-item p,
-.footer p {
-	color: #43566b;
-	font-size: 1rem;
-	line-height: 1.8;
-}
-
-/* Custom links */
-body a:not(.navmenu a):not(.stretched-link):not(.social-links a) {
-	color: #6b3fa0;
-	font-weight: 600;
-	text-decoration: underline;
-	text-decoration-color: #c6a9e3;
-	text-decoration-thickness: 1px;
-	text-underline-offset: 3px;
-	transition: color 0.2s ease, text-decoration-color 0.2s ease;
-}
-
-body a:not(.navmenu a):not(.stretched-link):not(.social-links a):hover {
-	color: #3d2462;
-	text-decoration-color: currentColor;
-}
-
-body a:not(.navmenu a):not(.stretched-link):not(.social-links a):active {
-	color: #a33b70;
-}
-
-/* Custom buttons and interactive states */
-button,
-input[type="button"],
-input[type="submit"],
-.btn {
-	border: 2px solid #176b70;
-	border-radius: 999px;
-	background: #176b70;
-	color: #ffffff;
-	font-family: var(--default-font);
-	font-weight: 700;
-	padding: 0.65rem 1.35rem;
-	transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
-}
-
-button:hover,
-input[type="button"]:hover,
-input[type="submit"]:hover,
-.btn:hover {
-	border-color: #124e52;
-	background: #124e52;
-	color: #ffffff;
-	box-shadow: 0 6px 16px rgba(23, 107, 112, 0.25);
-	transform: translateY(-2px);
-}
-
-button:active,
-input[type="button"]:active,
-input[type="submit"]:active,
-.btn:active {
-	border-color: #0c3d40;
-	background: #0c3d40;
-	color: #ffffff;
-	box-shadow: none;
-	transform: translateY(1px);
-}
-
-button:focus-visible,
-input[type="button"]:focus-visible,
-input[type="submit"]:focus-visible,
-.btn:focus-visible,
-body a:focus-visible {
-	outline: 3px solid #d19b35;
-	outline-offset: 3px;
+a:hover {
+  color: color-mix(in srgb, var(--accent-color), transparent 25%);
+  text-decoration: none;
 }
