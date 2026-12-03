@@ -32,11 +32,28 @@ h6 {
 
 a {
   color: var(--accent-color);
-  text-decoration: none;
+  text-decoration: underline;
   transition: 0.3s;
 }
 
 a:hover {
-  color: color-mix(in srgb, var(--accent-color), transparent 25%);
-  text-decoration: none;
+  color: var(--heading-color);
+}
+
+button,
+.contact .php-email-form button[type="submit"] {
+  color: white;
+  background-color: var(--accent-color);
+  border: 2px solid var(--accent-color);
+  padding: 10px 20px;
+}
+
+button:hover,
+.contact .php-email-form button[type="submit"]:hover {
+  background-color: var(--heading-color);
+}
+
+button:active,
+.contact .php-email-form button[type="submit"]:active {
+  background-color: var(--default-color);
 }
